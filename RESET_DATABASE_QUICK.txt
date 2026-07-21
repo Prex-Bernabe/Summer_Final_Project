@@ -1,0 +1,47 @@
+================================================================================
+  DATABASE RESET - QUICK REFERENCE
+================================================================================
+
+🚀 EASIEST METHOD (Just double-click this file):
+
+   Windows: fresh_database.bat
+   Mac/Linux: fresh_database.sh
+
+================================================================================
+
+⚡ COMMAND LINE METHOD:
+
+   php artisan db:fresh-production
+
+================================================================================
+
+🔑 ADMIN LOGIN AFTER RESET:
+
+   Email: admin@subohotel.com
+   Password: Admin@12345
+
+================================================================================
+
+✅ WHAT GETS DELETED:
+
+   • All bookings
+   • All users
+   • All customer emails
+   • All notifications
+   • All contact messages
+
+❌ WHAT STAYS:
+
+   • Categories (Room Amenities, Dining, Spa, etc.)
+   • Products (Services and amenities)
+   • Database structure
+
+================================================================================
+
+⚠️  WARNING: This deletes ALL customer data!
+
+================================================================================
+
+📖 For detailed instructions, see: DATABASE_RESET_GUIDE.md
+
+================================================================================

@@ -1,0 +1,126 @@
+<?php
+
+return [
+    // Navigation
+    'nav' => [
+        'book_room' => 'Mag-book ng Silid',
+        'my_bookings' => 'Aking mga Booking',
+        'contact_us' => 'Makipag-ugnayan',
+        'rooms_services' => 'Mga Silid at Serbisyo',
+        'dashboard' => 'Dashboard',
+        'analytics' => 'Analytics',
+        'payments' => 'Mga Bayad',
+        'calendar' => 'Kalendaryo',
+        'admin' => 'Admin',
+        'reviews' => 'Mga Review',
+        'messages' => 'Mga Mensahe',
+        'send_email' => 'Magpadala ng Email',
+        'notifications' => 'Mga Abiso',
+        'sign_in' => 'Mag-sign In',
+        'register' => 'Magrehistro',
+        'sign_out' => 'Mag-sign Out',
+    ],
+
+    // Common
+    'common' => [
+        'welcome_back' => 'Maligayang pagbabalik',
+        'language' => 'Wika',
+        'english' => 'English',
+        'tagalog' => 'Tagalog',
+        'submit' => 'Isumite',
+        'cancel' => 'Kanselahin',
+        'save' => 'I-save',
+        'delete' => 'Burahin',
+        'edit' => 'I-edit',
+        'back' => 'Bumalik',
+        'next' => 'Susunod',
+        'previous' => 'Nakaraan',
+        'search' => 'Maghanap',
+        'filter' => 'I-filter',
+        'loading' => 'Kumakarga...',
+        'no_results' => 'Walang resulta.',
+        'success' => 'Tagumpay!',
+        'error' => 'May Mali!',
+        'required' => 'Kinakailangan',
+        'optional' => 'Opsyonal',
+    ],
+
+    // Booking
+    'booking' => [
+        'reference' => 'Reference',
+        'customer' => 'Customer',
+        'room_type' => 'Uri ng Silid',
+        'check_in' => 'Check-in',
+        'check_out' => 'Check-out',
+        'nights' => 'Mga Gabi',
+        'guests' => 'Mga Bisita',
+        'rooms' => 'Mga Silid',
+        'amount' => 'Halaga',
+        'status' => 'Katayuan',
+        'pending' => 'Naghihintay',
+        'accepted' => 'Tinanggap',
+        'rejected' => 'Tinanggihan',
+        'cancelled' => 'Kinansela',
+        'booking_details' => 'Detalye ng Booking',
+        'special_requests' => 'Mga Espesyal na Kahilingan',
+        'total_amount' => 'Kabuuang Halaga',
+    ],
+
+    // Payment
+    'payment' => [
+        'payment_status' => 'Katayuan ng Bayad',
+        'payment_method' => 'Paraan ng Pagbabayad',
+        'payment_reference' => 'Reference ng Bayad',
+        'pending_payment' => 'Naghihintay na Bayad',
+        'paid' => 'Nabayaran',
+        'refunded' => 'Na-refund',
+        'failed' => 'Nabigo',
+        'bank_transfer' => 'Bank Transfer',
+        'paypal' => 'PayPal',
+        'credit_card' => 'Credit/Debit Card',
+        'cash' => 'Cash sa Pag-dating',
+        'deposit_amount' => 'Halaga ng Deposito',
+        'remaining_balance' => 'Natitirang Balanse',
+        'total_revenue' => 'Kabuuang Kita',
+        'pending_payments' => 'Naghihintay na Bayad',
+    ],
+
+    // Reviews
+    'reviews' => [
+        'write_review' => 'Magsulat ng Review',
+        'customer_reviews' => 'Mga Review ng Customer',
+        'your_rating' => 'Iyong Rating',
+        'your_review' => 'Iyong Review',
+        'no_reviews' => 'Walang review pa.',
+        'pending_review' => 'Naghihintay na Review',
+        'approved' => 'Naaprubahan',
+        'review_moderation' => 'Pag-moderate ng Review',
+    ],
+
+    // Analytics
+    'analytics' => [
+        'dashboard' => 'Analytics Dashboard',
+        'total_bookings' => 'Kabuuang Bookings',
+        'total_customers' => 'Kabuuang Customers',
+        'pending_bookings' => 'Naghihintay na Bookings',
+        'accepted_bookings' => 'Tinanggap na Bookings',
+        'avg_booking_value' => 'Average na Halaga',
+        'revenue_trend' => 'Trend ng Kita',
+        'bookings_by_status' => 'Bookings ayon sa Katayuan',
+        'popular_rooms' => 'Sikat na Uri ng Silid',
+        'recent_bookings' => 'Kamakailang Bookings',
+    ],
+
+    // Email
+    'email' => [
+        'compose_email' => 'Sumulat ng Email',
+        'send_email' => 'Magpadala ng Email sa Customers',
+        'recipient_type' => 'Uri ng Tatanggap',
+        'single_user' => 'Isang User',
+        'all_users' => 'Lahat ng Users',
+        'custom_email' => 'Custom na Email',
+        'email_subject' => 'Paksa ng Email',
+        'email_message' => 'Mensahe ng Email',
+        'your_signature' => 'Iyong Pangalan (Pirma)',
+    ],
+];

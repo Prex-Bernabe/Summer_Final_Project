@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUBO HOTEL — Rooms Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/subo-hotel.css">
+</head>
+<body>
+
+<header class="sh-header">
+    <div class="sh-header-inner">
+        <a href="#" class="sh-logo">
+            <span class="sh-logo-mark">SUBO</span>
+            <span class="sh-logo-sub">H&nbsp;&nbsp;O&nbsp;&nbsp;T&nbsp;&nbsp;E&nbsp;&nbsp;L</span>
+        </a>
+
+        <input type="checkbox" id="sh-nav-toggle" class="sh-nav-toggle-input">
+        <label for="sh-nav-toggle" class="sh-nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
+
+        <nav class="sh-nav">
+            <div class="sh-nav-primary">
+                <a href="#" class="sh-nav-link">Rooms</a>
+                <a href="#" class="sh-nav-link">Catalog</a>
+            </div>
+            <div class="sh-nav-actions">
+                <a href="#" class="sh-icon-btn" aria-label="Notifications">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+                    <span class="sh-notif-badge">3</span>
+                </a>
+                <details class="sh-user-menu">
+                    <summary>
+                        <span class="sh-user-avatar">E</span>
+                        <span class="sh-user-name">Elena</span>
+                    </summary>
+                    <div class="sh-user-dropdown">
+                        <a href="#" class="sh-user-dropdown-link">Notifications</a>
+                        <a href="#" class="sh-user-dropdown-link sh-user-dropdown-signout">Sign Out</a>
+                    </div>
+                </details>
+                <a href="#" class="sh-header-cta">Book a Room</a>
+            </div>
+        </nav>
+    </div>
+    <div class="sh-header-rule"></div>
+</header>
+
+<main class="sh-shell">
+
+<section class="sh-hero sh-hero-compact">
+    <div class="sh-hero-inner">
+        <span class="sh-eyebrow">Accommodations</span>
+        <h1 class="sh-hero-title">Find Your Room</h1>
+        <p class="sh-hero-copy">Browse by category to see live availability, photos, and nightly rates.</p>
+    </div>
+    <div class="sh-wave" aria-hidden="true">
+        <svg viewBox="0 0 400 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,60 C80,110 120,10 200,55 C280,100 320,20 400,60 L400,120 L0,120 Z" fill="rgba(201,166,107,0.16)"/>
+            <path d="M0,80 C90,40 150,110 220,75 C300,35 340,95 400,70 L400,120 L0,120 Z" fill="rgba(250,246,236,0.08)"/>
+        </svg>
+    </div>
+</section>
+
+<div class="sh-shell-single">
+    <nav class="sh-category-nav">
+        <a href="#" class="sh-category-chip is-active">Standard</a>
+        <a href="#" class="sh-category-chip">Deluxe</a>
+        <a href="#" class="sh-category-chip">Suite</a>
+        <a href="#" class="sh-category-chip">Presidential</a>
+    </nav>
+
+    <div class="sh-room-grid">
+        <div class="sh-room-card">
+            <div class="sh-room-media">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Standard Garden Room">
+                <span class="sh-room-type-badge">Standard Room</span>
+                <span class="sh-room-badge">6 rooms left</span>
+            </div>
+            <div class="sh-room-body">
+                <div class="sh-room-top-row">
+                    <h3 class="sh-room-name">Standard Garden Room</h3>
+                    <span class="sh-room-price">&#8369;3,500.00</span>
+                </div>
+                <p class="sh-room-sub">Room 101 &middot; Floor 1</p>
+                <div class="sh-room-specs">
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> 2</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 1 bed</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M8.5 16a6 6 0 017 0"/><circle cx="12" cy="20" r="1"/></svg></span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h20M6 12v6M12 12v9M18 12v4"/></svg></span>
+                </div>
+                <div class="sh-room-actions">
+                    <a href="#" class="sh-btn sh-btn-outline-gold sh-btn-sm">Details</a>
+                    <a href="#" class="sh-btn sh-btn-confirm sh-btn-sm">Book</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sh-room-card">
+            <div class="sh-room-media">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80" alt="Standard Twin Room">
+                <span class="sh-room-type-badge">Standard Room</span>
+                <span class="sh-room-badge is-low">2 rooms left</span>
+            </div>
+            <div class="sh-room-body">
+                <div class="sh-room-top-row">
+                    <h3 class="sh-room-name">Standard Twin Room</h3>
+                    <span class="sh-room-price">&#8369;3,800.00</span>
+                </div>
+                <p class="sh-room-sub">Room 102 &middot; Floor 1</p>
+                <div class="sh-room-specs">
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> 2</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 2 beds</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M8.5 16a6 6 0 017 0"/><circle cx="12" cy="20" r="1"/></svg></span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h20M6 12v6M12 12v9M18 12v4"/></svg></span>
+                </div>
+                <div class="sh-room-actions">
+                    <a href="#" class="sh-btn sh-btn-outline-gold sh-btn-sm">Details</a>
+                    <a href="#" class="sh-btn sh-btn-confirm sh-btn-sm">Book</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sh-room-card">
+            <div class="sh-room-media">
+                <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80" alt="Garden Deluxe Room">
+                <span class="sh-room-type-badge">Deluxe Room</span>
+                <span class="sh-room-badge">4 rooms left</span>
+            </div>
+            <div class="sh-room-body">
+                <div class="sh-room-top-row">
+                    <h3 class="sh-room-name">Garden Deluxe Room</h3>
+                    <span class="sh-room-price">&#8369;4,600.00</span>
+                </div>
+                <p class="sh-room-sub">Room 103 &middot; Floor 1</p>
+                <div class="sh-room-specs">
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> 2</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 1 bed</span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M8.5 16a6 6 0 017 0"/><circle cx="12" cy="20" r="1"/></svg></span>
+                    <span class="sh-room-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h20M6 12v6M12 12v9M18 12v4"/></svg></span>
+                </div>
+                <div class="sh-room-actions">
+                    <a href="#" class="sh-btn sh-btn-outline-gold sh-btn-sm">Details</a>
+                    <a href="#" class="sh-btn sh-btn-confirm sh-btn-sm">Book</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer class="sh-footer">
+    <div class="sh-footer-rule"></div>
+    <p>&copy; 2026 Subo Hotel &mdash; Reservations are confirmed subject to our Terms &amp; Conditions and cancellation policy.</p>
+</footer>
+
+</body>
+</html>

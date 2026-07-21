@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUBO HOTEL — Style Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/subo-hotel.css">
+</head>
+<body>
+
+<header class="sh-header">
+    <div class="sh-header-inner">
+        <a href="#" class="sh-logo">
+            <span class="sh-logo-mark">SUBO</span>
+            <span class="sh-logo-sub">H&nbsp;&nbsp;O&nbsp;&nbsp;T&nbsp;&nbsp;E&nbsp;&nbsp;L</span>
+        </a>
+        <div class="sh-header-meta">
+            <span class="sh-header-step">Reservation Concierge</span>
+            <nav class="sh-header-auth">
+                <a href="#" class="sh-link-btn">Catalog</a>
+                <a href="#" class="sh-link-btn">Notifications<span class="sh-notif-badge">3</span></a>
+                <span class="sh-header-user">Hi, Elena</span>
+                <a href="#" class="sh-header-cta">Book a Room</a>
+            </nav>
+        </div>
+    </div>
+    <div class="sh-header-rule"></div>
+</header>
+
+<main class="sh-shell">
+
+<section class="sh-hero">
+    <div class="sh-hero-inner">
+        <span class="sh-eyebrow">Manila Bay &middot; Est. 1998</span>
+        <h1 class="sh-hero-title">Welcome to Subo Hotel.</h1>
+        <p class="sh-hero-copy">Warm, unhurried hospitality on the bay. Sign in or create a free account to check rates, pick your room, and confirm your reservation in minutes.</p>
+        <div class="sh-hero-actions">
+            <a href="#" class="sh-btn sh-btn-confirm">Reserve Your Stay &rarr;</a>
+            <a href="#" class="sh-btn sh-btn-secondary sh-btn-on-dark">Sign In</a>
+        </div>
+    </div>
+    <div class="sh-wave" aria-hidden="true">
+        <svg viewBox="0 0 400 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,60 C80,110 120,10 200,55 C280,100 320,20 400,60 L400,120 L0,120 Z" fill="rgba(180,144,63,0.14)"/>
+            <path d="M0,80 C90,40 150,110 220,75 C300,35 340,95 400,70 L400,120 L0,120 Z" fill="rgba(246,241,231,0.08)"/>
+        </svg>
+    </div>
+</section>
+
+<div class="sh-shell-single">
+    <div class="sh-feature-grid">
+        <div class="sh-feature">
+            <span class="sh-eyebrow">01</span>
+            <h3>Rooms for every stay</h3>
+            <p>From Standard to Presidential Suite — transparent nightly rates, no surprises at checkout.</p>
+        </div>
+        <div class="sh-feature">
+            <span class="sh-eyebrow">02</span>
+            <h3>Book in four easy steps</h3>
+            <p>Guest details, dates, documents, and a final review — most guests finish in under five minutes.</p>
+        </div>
+        <div class="sh-feature">
+            <span class="sh-eyebrow">03</span>
+            <h3>Secure guest accounts</h3>
+            <p>Your details are saved to your account so future stays are even quicker to book.</p>
+        </div>
+    </div>
+
+    <div class="sh-cta-banner">
+        <div>
+            <h3>Ready to book your room?</h3>
+            <p class="sh-muted">Create a free account or sign in — it only takes a moment.</p>
+        </div>
+        <div class="sh-hero-actions">
+            <a href="#" class="sh-btn sh-btn-primary">Create Account</a>
+            <a href="#" class="sh-btn sh-btn-secondary">Sign In</a>
+        </div>
+    </div>
+</div>
+
+<div class="sh-shell-grid">
+    <aside class="sh-side-panel">
+        <span class="sh-numeral">II</span>
+        <span class="sh-eyebrow">Your Stay</span>
+        <h2 class="sh-side-title">Choose your&nbsp;sanctuary</h2>
+        <p class="sh-side-copy">From garden-view rooms to the Presidential Suite, select the space and dates that suit your escape.</p>
+        <div class="sh-wave" aria-hidden="true">
+            <svg viewBox="0 0 400 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,60 C80,110 120,10 200,55 C280,100 320,20 400,60 L400,120 L0,120 Z" fill="rgba(180,144,63,0.14)"/>
+                <path d="M0,80 C90,40 150,110 220,75 C300,35 340,95 400,70 L400,120 L0,120 Z" fill="rgba(246,241,231,0.08)"/>
+            </svg>
+        </div>
+    </aside>
+
+    <div class="sh-content-col">
+        <ol class="sh-rail">
+            <li class="sh-rail-item is-complete"><span class="sh-rail-dot">&#10003;</span><span class="sh-rail-label">Guest</span></li>
+            <li class="sh-rail-item is-active"><span class="sh-rail-dot">2</span><span class="sh-rail-label">Stay</span></li>
+            <li class="sh-rail-item"><span class="sh-rail-dot">3</span><span class="sh-rail-label">Documents</span></li>
+            <li class="sh-rail-item"><span class="sh-rail-dot">4</span><span class="sh-rail-label">Confirm</span></li>
+        </ol>
+
+        <div class="sh-alert sh-alert-success"><strong>Success!</strong> Your guest details were saved.</div>
+
+        <div class="sh-card">
+            <h1 class="sh-step-title">Step 2 &middot; Booking Details</h1>
+            <p class="sh-step-subtitle">Choose your room and stay dates.</p>
+
+            <div class="sh-field">
+                <label for="room_type">Room Type</label>
+                <select id="room_type">
+                    <option>Deluxe &mdash; &#8369;6,500 / night</option>
+                </select>
+            </div>
+
+            <div class="sh-field-row">
+                <div class="sh-field">
+                    <label for="in">Check-in Date</label>
+                    <input type="date" id="in" value="2026-08-14">
+                </div>
+                <div class="sh-field">
+                    <label for="out">Check-out Date</label>
+                    <input type="date" id="out" value="2026-08-17">
+                </div>
+            </div>
+
+            <div class="sh-field">
+                <label class="sh-checkbox-label">
+                    <input type="checkbox" checked>
+                    Notify me of upgrade availability
+                </label>
+            </div>
+
+            <div class="sh-actions">
+                <a href="#" class="sh-btn sh-btn-secondary">&larr; Back</a>
+                <button class="sh-btn sh-btn-primary">Continue &rarr;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="sh-shell-single">
+    <h1 class="sh-step-title" style="margin-bottom:20px;">Booking Applications</h1>
+    <table class="sh-cost-table">
+        <thead>
+            <tr><td><strong>Reference</strong></td><td><strong>Guest</strong></td><td><strong>Room</strong></td><td><strong>Total</strong></td><td><strong>Status</strong></td></tr>
+        </thead>
+        <tbody>
+            <tr><td>SB-10245</td><td>Elena Cruz</td><td>Deluxe Suite</td><td>&#8369;19,500.00</td><td><span class="sh-pill sh-pill-accepted">Accepted</span></td></tr>
+            <tr><td>SB-10246</td><td>Marco Reyes</td><td>Presidential Suite</td><td>&#8369;42,000.00</td><td><span class="sh-pill sh-pill-pending">Pending</span></td></tr>
+            <tr><td>SB-10247</td><td>Ana Villar</td><td>Standard Room</td><td>&#8369;7,200.00</td><td><span class="sh-pill sh-pill-rejected">Rejected</span></td></tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="sh-shell-single">
+    <div class="sh-certificate">
+        <div class="sh-summary-header">
+            <svg class="sh-seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+            <h1 class="sh-step-title">Booking Confirmed</h1>
+            <p class="sh-step-subtitle">A confirmation has been sent to your email.</p>
+            <div class="sh-reference">Reference No. SB-10248</div>
+        </div>
+
+        <div class="sh-review-grid">
+            <div class="sh-review-block">
+                <h3>Guest</h3>
+                <dl>
+                    <dt>Name</dt><dd>Elena Cruz</dd>
+                    <dt>Email</dt><dd>elena@example.com</dd>
+                </dl>
+            </div>
+            <div class="sh-review-block">
+                <h3>Stay</h3>
+                <dl>
+                    <dt>Room</dt><dd>Deluxe Suite</dd>
+                    <dt>Dates</dt><dd>Aug 14 &ndash; Aug 17, 2026</dd>
+                </dl>
+            </div>
+            <div class="sh-review-block sh-cost-block">
+                <h3>Cost Summary</h3>
+                <table class="sh-cost-table">
+                    <tr><td>Room (3 nights)</td><td>&#8369;19,500.00</td></tr>
+                    <tr><td>Service Fee</td><td>&#8369;500.00</td></tr>
+                    <tr class="sh-cost-total"><td>Total</td><td>&#8369;20,000.00</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="sh-actions sh-actions-center">
+            <a href="#" class="sh-btn sh-btn-confirm">Print Confirmation</a>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer class="sh-footer">
+    <div class="sh-footer-rule"></div>
+    <p>&copy; 2026 Subo Hotel &mdash; Reservations are confirmed subject to our Terms &amp; Conditions and cancellation policy.</p>
+</footer>
+
+</body>
+</html>

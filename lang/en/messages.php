@@ -1,0 +1,126 @@
+<?php
+
+return [
+    // Navigation
+    'nav' => [
+        'book_room' => 'Book a Room',
+        'my_bookings' => 'My Bookings',
+        'contact_us' => 'Contact Us',
+        'rooms_services' => 'Rooms & Services',
+        'dashboard' => 'Dashboard',
+        'analytics' => 'Analytics',
+        'payments' => 'Payments',
+        'calendar' => 'Calendar',
+        'admin' => 'Admin',
+        'reviews' => 'Reviews',
+        'messages' => 'Messages',
+        'send_email' => 'Send Email',
+        'notifications' => 'Notifications',
+        'sign_in' => 'Sign In',
+        'register' => 'Register',
+        'sign_out' => 'Sign Out',
+    ],
+
+    // Common
+    'common' => [
+        'welcome_back' => 'Welcome back',
+        'language' => 'Language',
+        'english' => 'English',
+        'tagalog' => 'Tagalog',
+        'submit' => 'Submit',
+        'cancel' => 'Cancel',
+        'save' => 'Save',
+        'delete' => 'Delete',
+        'edit' => 'Edit',
+        'back' => 'Back',
+        'next' => 'Next',
+        'previous' => 'Previous',
+        'search' => 'Search',
+        'filter' => 'Filter',
+        'loading' => 'Loading...',
+        'no_results' => 'No results found.',
+        'success' => 'Success!',
+        'error' => 'Error!',
+        'required' => 'Required',
+        'optional' => 'Optional',
+    ],
+
+    // Booking
+    'booking' => [
+        'reference' => 'Reference',
+        'customer' => 'Customer',
+        'room_type' => 'Room Type',
+        'check_in' => 'Check-in',
+        'check_out' => 'Check-out',
+        'nights' => 'Nights',
+        'guests' => 'Guests',
+        'rooms' => 'Rooms',
+        'amount' => 'Amount',
+        'status' => 'Status',
+        'pending' => 'Pending',
+        'accepted' => 'Accepted',
+        'rejected' => 'Rejected',
+        'cancelled' => 'Cancelled',
+        'booking_details' => 'Booking Details',
+        'special_requests' => 'Special Requests',
+        'total_amount' => 'Total Amount',
+    ],
+
+    // Payment
+    'payment' => [
+        'payment_status' => 'Payment Status',
+        'payment_method' => 'Payment Method',
+        'payment_reference' => 'Payment Reference',
+        'pending_payment' => 'Pending Payment',
+        'paid' => 'Paid',
+        'refunded' => 'Refunded',
+        'failed' => 'Failed',
+        'bank_transfer' => 'Bank Transfer',
+        'paypal' => 'PayPal',
+        'credit_card' => 'Credit/Debit Card',
+        'cash' => 'Cash on Arrival',
+        'deposit_amount' => 'Deposit Amount',
+        'remaining_balance' => 'Remaining Balance',
+        'total_revenue' => 'Total Revenue',
+        'pending_payments' => 'Pending Payments',
+    ],
+
+    // Reviews
+    'reviews' => [
+        'write_review' => 'Write a Review',
+        'customer_reviews' => 'Customer Reviews',
+        'your_rating' => 'Your Rating',
+        'your_review' => 'Your Review',
+        'no_reviews' => 'No reviews yet.',
+        'pending_review' => 'Pending Review',
+        'approved' => 'Approved',
+        'review_moderation' => 'Review Moderation',
+    ],
+
+    // Analytics
+    'analytics' => [
+        'dashboard' => 'Analytics Dashboard',
+        'total_bookings' => 'Total Bookings',
+        'total_customers' => 'Total Customers',
+        'pending_bookings' => 'Pending Bookings',
+        'accepted_bookings' => 'Accepted Bookings',
+        'avg_booking_value' => 'Avg Booking Value',
+        'revenue_trend' => 'Revenue Trend',
+        'bookings_by_status' => 'Bookings by Status',
+        'popular_rooms' => 'Popular Room Types',
+        'recent_bookings' => 'Recent Bookings',
+    ],
+
+    // Email
+    'email' => [
+        'compose_email' => 'Compose Email',
+        'send_email' => 'Send Email to Customers',
+        'recipient_type' => 'Recipient Type',
+        'single_user' => 'Single User',
+        'all_users' => 'All Users',
+        'custom_email' => 'Custom Email',
+        'email_subject' => 'Email Subject',
+        'email_message' => 'Email Message',
+        'your_signature' => 'Your Name (Signature)',
+    ],
+];
